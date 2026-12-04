@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Wedding of Maksud &amp; Fathima Riza</title>
+<meta name="description" content="With joy, we invite you to the wedding of Maksud &amp; Fathima Riza on Saturday, 19 December 2026 at Majestic Villa, Edaneer, Cherkala.">
+<meta name="theme-color" content="#6B1420">
+<meta property="og:type" content="website"><meta property="og:title" content="Wedding of Maksud &amp; Fathima Riza">
+<meta property="og:description" content="Saturday, 19 December 2026 · Majestic Villa, Edaneer, Cherkala, Kasaragod">
+<!-- After publishing, change to the full address, e.g. https://YOUR-SITE/og-image.png -->
+<meta property="og:image" content="og-image.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Cinzel:wght@400;500&family=Amiri:wght@400;700&family=Noto+Serif+Malayalam:wght@400;600&family=Noto+Serif+Kannada:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>#curtain{display:none}.reveal,.r{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="locked">
+<a class="skip" href="#main" data-i="skip">Skip to content</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+<audio id="bgm" loop preload="none"></audio>
+
+<div id="curtain" role="dialog" aria-label="Opening the wedding invitation">
+ <div class="rays" aria-hidden="true"></div><div class="glow"></div><div class="valance"></div><div class="drape l"></div><div class="drape r"></div>
+ <p class="cur-cap top" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+ <button class="seal" id="openBtn"><b>M&amp;F</b><small data-i="tapOpen">Tap to open</small></button>
+ <p class="cur-cap bot"><span data-i="groomName"></span> &amp; <span data-i="brideName"></span></p>
+</div>
+
+<div id="langbar" role="group" data-aria="lang"><button data-lang="en" lang="en">English</button><button data-lang="ml" lang="ml">മലയാളം</button><button data-lang="kn" lang="kn">ಕನ್ನಡ</button></div>
+<div id="progress"></div>
+<header id="top"><a class="logo" href="#home" aria-label="Home">M&amp;F</a>
+ <button id="musicBtn" class="mbtn" type="button" hidden aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path class="mute" d="M3 3l18 18"/></svg></button>
+</header>
+
+<main id="main">
+<section id="home" class="hero" aria-label="Home">
+ <div class="vine tl" data-vine></div><div class="vine tr" data-vine></div>
+ <div class="orbs" data-orbs aria-hidden="true"></div>
+ <div class="arch">
+  <svg class="mono r" viewBox="0 0 120 120" role="img" aria-label="M and F monogram" fill="none" stroke="#C5A46D"><circle cx="60" cy="60" r="56" stroke-width="1.2"/><circle cx="60" cy="60" r="50" stroke-width=".6"/><text x="60" y="72" text-anchor="middle" font-family="Great Vibes,Lora,serif" font-size="46" fill="#6B1420" stroke="none">M&amp;F</text></svg>
+  <p class="ar r" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p class="sub r" data-i="bismillah"></p>
+  <p class="eyebrow r" data-i="together"></p>
+  <h1 class="r" tabindex="-1"><span data-i="groomName"></span><i class="amp">&amp;</i><span data-i="brideName"></span></h1>
+  <div class="rule r"></div>
+  <p class="date r" data-i="weekdayDate"></p>
+ </div>
+ <a class="scroll r" href="#invite"><span data-i="scroll"></span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></a>
+</section>
+
+<section id="invite" class="sec" aria-label="Invitation"><div class="frame reveal">
+ <svg class="corner c-bl"><use href="#sprig"/></svg><svg class="corner c-tl"><use href="#sprig"/></svg><svg class="corner c-br"><use href="#sprig"/></svg><svg class="corner c-tr"><use href="#sprig"/></svg>
+ <p class="sub" data-i="bismillah"></p><div class="flora" data-flora></div>
+ <h2 class="name" data-i="hostNames"></h2>
+ <p class="addr" data-i="hostAddress"></p>
+ <p class="lead" data-i="invites"></p>
+ <h2 class="name big" data-i="groomName"></h2>
+ <p class="addr" data-i="groomLine"></p>
+ <p class="with"><span data-i="with"></span></p>
+ <h2 class="name big" data-i="brideName"></h2>
+ <p class="addr" data-i="brideLine"></p><p class="addr" data-i="bridePlace"></p>
+ <p class="ar" lang="ar" dir="rtl">بَارَكَ اللهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+ <div class="flora" data-flora></div>
+ <p class="when" data-i="inshaAllah"></p>
+ <p class="when" data-i="onDate"></p><p class="addr">(<span data-i="hijri"></span>)</p>
+ <p class="when" data-i="atTime"></p><p class="when" data-i="atVenue"></p>
+ <h2 class="name" data-i="nikah"></h2>
+ <p class="verse" data-i="verse"></p><p class="ref" data-i="blessing"></p>
+ <p class="lead" data-i="presence"></p>
+</div></section>
+
+<section id="date" class="sec dark" aria-label="The date">
+ <div class="reveal wrapc">
+  <p class="eyebrow" data-i="detailsH"></p>
+  <div class="bigdate"><span data-i="weekday"></span><b>17</b><span data-i="monthYear"></span></div>
+  <div class="count" id="count" role="timer"><div><b>00</b><span data-i="d"></span></div><div><b>00</b><span data-i="h"></span></div><div><b>00</b><span data-i="m"></span></div><div><b>00</b><span data-i="s"></span></div></div>
+  <p class="lead" id="done" hidden data-i="passed"></p>
+  <p class="note" data-i="countdownNote"></p>
+  <p class="eyebrow" style="margin-top:1.6rem" data-i="calH"></p>
+  <a class="btn gold" id="gcal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-i="gcal"></span></a>
+  <button class="btn ghostw" id="ics" type="button" data-i="ics"></button>
+ </div>
+</section>
+
+<section id="venue" class="sec" aria-label="Venue"><div class="reveal wrapc">
+ <p class="eyebrow" data-i="venueEyebrow"></p><h2 class="h" data-i="venueH"></h2><div class="flora" data-flora></div>
+ <div class="vcard"><h3 data-i="venueName"></h3><p data-i="venueAddress"></p>
+  <a class="btn" id="gmaps" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-i="directions"></span></a>
+  <a class="btn ghost" id="amaps" target="_blank" rel="noopener" data-i="apple"></a>
+  <button class="btn ghost" id="copyAddr" type="button" data-i="copyAddr"></button>
+  <p class="note" id="copyMsg" role="status"></p>
+  <iframe id="mapFrame" data-i-title="mapTitle" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+ </div>
+  <div id="contact" hidden><p data-i="contactText"></p><a class="btn ghost" id="tel"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><span data-i="call"></span></a></div>
+</div></section>
+
+
+<section id="closing" class="sec closing" aria-label="Best wishes">
+ <div class="vine tl bt" data-vine></div><div class="vine tr bt" data-vine></div>
+ <div class="reveal wrapc"><div class="flora" data-flora></div><h2 class="h" data-i="closingH"></h2><p class="fam" data-i="familyFriends"></p><div class="flora" data-flora></div></div>
+</section>
+</main>
+
+<footer><svg class="mono" viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#C5A46D"><circle cx="60" cy="60" r="56" stroke-width="1.2"/><text x="60" y="72" text-anchor="middle" font-family="Great Vibes,Lora,serif" font-size="40" fill="#E8D3A4" stroke="none">M&amp;F</text></svg>
+ <p class="fn"><span data-i="groomName"></span> &amp; <span data-i="brideName"></span></p><p data-i="weekdayDate"></p><p class="note" data-i="footer"></p></footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="sprig" viewBox="0 0 80 80"><path d="M6 74C20 60 34 40 70 8" fill="none" stroke="#A88955" stroke-width="1.2" stroke-linecap="round"/><g fill="#C5A46D"><ellipse cx="19" cy="61" rx="8" ry="3.2" transform="rotate(-96 19 61)"/><ellipse cx="32" cy="48" rx="8" ry="3.2" transform="rotate(4 32 48)"/><ellipse cx="44" cy="34" rx="8" ry="3.2" transform="rotate(-96 44 34)"/><ellipse cx="57" cy="21" rx="8" ry="3.2" transform="rotate(4 57 21)"/><ellipse cx="70" cy="8" rx="8" ry="3.2" transform="rotate(-46 70 8)"/></g></symbol></defs></svg>
+<script src="js/config.js"></script><script src="js/translations.js"></script><script src="js/app.js"></script>
+</body></html>
