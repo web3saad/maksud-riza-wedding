@@ -9,7 +9,7 @@ const pad = n => String(n).padStart(2, '0'), get = (o, p) => p.split('.').reduce
 /* ---------- language ---------- */
 const h12 = ((C.time.hour + 11) % 12) + 1, t12 = `${h12}:${pad(C.time.minute)}`;
 const vars = { time: `${t12} ${C.time.hour >= 12 ? 'PM' : 'AM'}`, t12, bride: C.bride, groom: C.groom, groomFull: C.groomFull,
-  venue: C.venueName, hostNames: C.host.names, hostAddress: C.host.address, groomLine: C.groomFamily.line, brideLine: C.brideFamily.line, bridePlace: C.brideFamily.place, hijri: C.hijri, venueAddress: C.venueAddress };
+  venue: C.venueName, venueName: C.venueName, hostNames: C.host.names, hostAddress: C.host.address, groomLine: C.groomFamily.line, brideLine: C.brideFamily.line, bridePlace: C.brideFamily.place, hijri: C.hijri, venueAddress: C.venueAddress };
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (m, k) => (v && v[k] !== undefined ? v[k] : vars[k] !== undefined ? vars[k] : m));
 let lang = 'en';
 try { const q = new URLSearchParams(location.search).get('lang'); lang = TR[q] ? q : (TR[localStorage.getItem('lang')] ? localStorage.getItem('lang') : 'en'); } catch (e) {}
